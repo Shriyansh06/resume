@@ -1,0 +1,48 @@
+ALEXANDER CHEN
+San Francisco, CA | (555) 123-4567 | alex.chen.dev@email.com | github.com/alexchen-dev | linkedin.com/in/alexchendev
+
+SUMMARY
+Senior Software Engineer with 6+ years of experience architecting and developing scalable backend systems and intelligent AI-driven applications. Proven track record of leading cross-functional teams, optimizing database performance, and deploying robust microservices on AWS and GCP. Passionate about machine learning pipelines and modern Python frameworks.
+
+TECHNICAL SKILLS
+• Programming Languages: Python (Expert), JavaScript/TypeScript, SQL, Go, C++
+• Frameworks & Libraries: FastAPI, Django, React, Node.js, LangChain, PyTorch, Pandas
+• Databases: PostgreSQL, MongoDB, Redis, Elasticsearch
+• Cloud & DevOps: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, CI/CD (GitHub Actions), Terraform
+• Architecture: Microservices, RESTful APIs, GraphQL, Event-Driven Architecture (Kafka)
+
+EXPERIENCE
+
+Senior Software Engineer | TechNova Solutions | San Francisco, CA
+March 2021 – Present
+• Architected and deployed a scalable AI microservice using FastAPI and Python, processing over 1M requests per day with sub-50ms latency.
+• Integrated LLMs (OpenAI, Anthropic) into the core product, resulting in a 40% reduction in manual data entry for enterprise clients.
+• Led a team of 4 junior developers, conducting code reviews, mentoring, and establishing agile best practices.
+• Optimized PostgreSQL query performance by introducing strategic indexing and caching with Redis, reducing database load by 35%.
+• Designed CI/CD pipelines using GitHub Actions, cutting deployment time from 45 minutes to under 10 minutes.
+
+Software Engineer | DataStream Analytics | Seattle, WA
+June 2018 – February 2021
+• Developed a real-time data ingestion pipeline using Apache Kafka and Python, handling 500GB of streaming data daily.
+• Built interactive data visualization dashboards using React and D3.js, empowering stakeholders to track KPIs in real-time.
+• Migrated legacy monolithic applications to Dockerized microservices orchestrated via Kubernetes on AWS.
+• Wrote comprehensive unit and integration tests (Pytest), achieving 92% code coverage across the backend repository.
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of Washington, Seattle, WA | Graduated: May 2018
+• GPA: 3.8/4.0
+• Relevant Coursework: Algorithms, Distributed Systems, Machine Learning, Database Management
+• Honors: Dean's List (2015-2018), Hackathon Winner (Best AI Application - 2017)
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect – Associate
+• DeepLearning.AI TensorFlow Developer Certificate
+
+PROJECTS
+
+AI-Powered Document Summarizer (Open Source)
+• Built a full-stack application using Streamlit and Python that summarizes long-form PDF documents using advanced NLP techniques.
+• Containerized the application with Docker and deployed it on Google Cloud Run.
+• Reached 500+ stars on GitHub and adopted by 3 local legal clinics for case review.

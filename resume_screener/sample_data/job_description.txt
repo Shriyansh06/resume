@@ -1,0 +1,26 @@
+Senior Python Backend Engineer
+
+Company: DataTech Solutions
+
+We are looking for a Senior Python Engineer to join our backend team.
+
+REQUIREMENTS:
+- 3+ years of Python development experience
+- Strong knowledge of FastAPI or Django
+- Experience with PostgreSQL and Redis
+- Docker and Kubernetes experience
+- AWS or GCP cloud experience
+- Understanding of microservices architecture
+
+NICE TO HAVE:
+- Machine learning experience
+- Kafka or message queue systems
+- Team leadership experience
+
+RESPONSIBILITIES:
+- Design and build scalable REST APIs
+- Optimize database performance
+- Mentor junior developers
+- Participate in system design decisions
+
+Employment Type: Full-time
